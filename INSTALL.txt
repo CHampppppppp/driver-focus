@@ -1,0 +1,34 @@
+DriverKeys 1.3 | GTA VI | Windows x64
+https://github.com/CHampppppppp/DriverKeys
+
+LarpCity 1.3.1 + ViceHook 0.3.3 (LARP) + story mode 1.0.2.1 (1794606036)
+
+简体中文
+1. 退出游戏并备份 Larp 根目录的 controls.ini。
+2. 把 DriverKeys.asi 复制到 mods 文件夹，与 ViceHook.dll 放在一起。
+3. 编辑 controls.ini，在 dpad_up 末尾追加 0x86，在 cancel 末尾追加 0x87。
+   保留原按键，用英文逗号分隔。若 cancel 原为 none，直接改成 0x87。
+   下方是 Classic PC 的示例。每项只保留一行。
+4. 键鼠模式重启，在 mods\ViceHook.log 中查找 [DriverKeys] 1.3 ready。
+   空手坐在驾驶位，按住右键聚焦。点按 ↑ 打开手机，点按 Ctrl 返回。
+   在改车店停稳，松开 WASD 和空格，按 Ctrl。若没有反应，先按 ↓ 再按 Ctrl。
+卸载时退出游戏，移走 DriverKeys.asi，撤销上述两处按键修改。
+
+Classic PC example / 按键示例
+
+dpad_up = UP, T, 0x86
+cancel = BACKSPACE, 0x87
+
+English
+1. Exit the game. Back up controls.ini in the active Larp folder.
+2. Place DriverKeys.asi beside mods\ViceHook.dll.
+3. Append 0x86 to dpad_up and 0x87 to cancel in controls.ini.
+   Keep your existing keys. Replace none with the new value if unbound.
+   See the Classic PC example above. Use one line per action.
+4. Restart in keyboard and mouse mode. Look for [DriverKeys] 1.3 ready
+   in mods\ViceHook.log. With empty hands in the driver's seat, hold
+   right-click to focus. Tap Up for the phone, then Ctrl to go back.
+   For mod shops, stop and release WASD and Space. Try Down before Ctrl.
+To uninstall, close the game, remove DriverKeys.asi and undo both edits.
+
+Reserve F23/F24 for this plugin. 请避免将 F23、F24 设为全局快捷键。
