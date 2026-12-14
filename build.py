@@ -1,4 +1,4 @@
-"""Build and test DriverKeys in ./build on 64-bit Windows."""
+"""Build and test Driver Focus in ./build on 64-bit Windows."""
 from pathlib import Path
 import argparse
 import hashlib

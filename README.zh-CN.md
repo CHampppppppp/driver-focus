@@ -1,8 +1,8 @@
-# DriverKeys · GTA 6 驾驶位键鼠插件
+# Driver Focus · GTA 6 驾驶位键鼠插件
 
 **在驾驶位长按鼠标右键聚焦，按 Ctrl 从手机或改车店菜单返回。** 适用于 Windows x64 上的 LarpCity（LARP），无需数字键盘。
 
-**[下载 DriverKeys 1.3 安装包](https://github.com/CHampppppppp/DriverKeys/releases/download/v1.3.0/DriverKeys-1.3.0-win64.zip)** · [English](README.md) · [版本与校验值](https://github.com/CHampppppppp/DriverKeys/releases)
+**[下载 Driver Focus 1.3 安装包](https://github.com/CHampppppppp/driver-focus/releases/download/v1.3.0/Driver-Focus-1.3.0-win64.zip)** · [English](README.md) · [版本与校验值](https://github.com/CHampppppppp/driver-focus/releases)
 
 | 场景 | 操作 |
 | --- | --- |
@@ -11,6 +11,8 @@
 | 改车店 | 停稳并松开 WASD 和空格，再点按 <kbd>Ctrl</kbd>。如果没反应，先按一下 <kbd>↓</kbd> 切换菜单选项，再按 Ctrl。 |
 
 ## 三步安装
+
+已安装 DriverKeys 1.3 的玩家无需重新安装或修改按键。插件文件名和日志前缀仍沿用 `DriverKeys`。
 
 适配 **LarpCity 1.3.1、支持 LARP 的 ViceHook 0.3.3、GTA VI 故事模式 1.0.2.1**（构建号 `1794606036`）。请开启键盘驾驶，确认正在使用的 Larp 目录里已有 `mods\ViceHook.dll` 和 `controls.ini`。[查看依赖说明](BUILD.md#runtime)，无需安装 Kerosene 菜单。
 
@@ -36,6 +38,6 @@
 
 插件仅在游戏位于前台且玩家坐在已识别车型的驾驶位时启用。步行、乘客、飞机、直升机和未知车型均跳过。[车型筛选规则](tools/models.py) 启用了 270 个车型 ID。模拟测试覆盖这些 ID，游戏内效果可能随车型和镜头变化。
 
-[编译和测试](BUILD.md) · [反馈问题](https://github.com/CHampppppppp/DriverKeys/issues/new) · [MIT 许可](LICENSE) · [第三方鸣谢](NOTICE.md)
+[编译和测试](BUILD.md) · [反馈问题](https://github.com/CHampppppppp/driver-focus/issues/new) · [MIT 许可](LICENSE) · [第三方鸣谢](NOTICE.md)
 
 本项目由社区独立开发，与 Rockstar Games、Take-Two Interactive、LarpCity 和 ViceHook 均无官方关联。

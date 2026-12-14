@@ -1,10 +1,10 @@
-# Building DriverKeys
+# Building Driver Focus
 
 ## Runtime
 
-DriverKeys targets [LarpCity 1.3.1](https://github.com/larpcity/larp/releases/tag/v1.3.1) with keyboard driving, [ViceHook with LARP support](https://github.com/ACDevkit/vicehook/tree/larp-support) 0.3.3 and story mode build `1794606036` on Windows x64. Start with a working ViceHook setup. The LARP package of [Kerosene 0.11.0-alpha](https://github.com/ACDevkit/Kerosene/releases/tag/v0.11.0-alpha) is the reference for the SDK and vehicle list. Keep your existing compatible loader. Only one copy of ViceHook should be active.
+Driver Focus targets [LarpCity 1.3.1](https://github.com/larpcity/larp/releases/tag/v1.3.1) with keyboard driving, [ViceHook with LARP support](https://github.com/ACDevkit/vicehook/tree/larp-support) 0.3.3 and story mode build `1794606036` on Windows x64. Start with a working ViceHook setup. The LARP package of [Kerosene 0.11.0-alpha](https://github.com/ACDevkit/Kerosene/releases/tag/v0.11.0-alpha) is the reference for the SDK and vehicle list. Keep your existing compatible loader. Only one copy of ViceHook should be active.
 
-DriverKeys uses the game's vehicle and camera state to decide when to send F23 for D-pad Up and F24 for Cancel. It also uses the game's per-frame input API for context-sensitive right-click. It does not edit your configuration. The game, loader and other mods are separate.
+Driver Focus uses the game's vehicle and camera state to decide when to send F23 for D-pad Up and F24 for Cancel. It also uses the game's per-frame input API for context-sensitive right-click. It does not edit your configuration. The game, loader and other mods are separate.
 
 ## Build and test on Windows x64
 
