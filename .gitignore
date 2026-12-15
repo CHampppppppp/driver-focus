@@ -6,3 +6,4 @@ __pycache__/
 *.dll
 *.zip
 controls.ini
+bindings.ini

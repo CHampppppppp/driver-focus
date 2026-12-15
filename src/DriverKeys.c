@@ -1,6 +1,6 @@
-/* DriverKeys 1.3 - ViceHook 0.3.3 / LarpCity 1.3.1.
+/* DriverKeys 1.3 - ViceHook for LarpCity or VODKA.
    Uses SDK queries and a single-frame PAD action. No controller drivers or global hooks.
-   F23 and F24 are reserved by controls.ini. Do not put system hotkeys on these keys. */
+   Reserve F23/F24 in controls.ini (Larp) or bindings.ini (VODKA). */
 #define WIN32_LEAN_AND_MEAN
 #include <windows.h>
 #include <stdint.h>

@@ -1,43 +1,31 @@
-# Driver Focus for GTA VI
+# Driver Focus
 
-**Hold right-click to focus from the driver's seat. Tap Ctrl to go back on the phone or in a mod shop.** A keyboard and mouse plugin for LarpCity (LARP) on Windows x64.
+**Hold right-click with empty hands to focus from the driver's seat. Tap Ctrl to go back on the phone or in a mod shop.**
 
-**[Download Driver Focus 1.3 for Windows](https://github.com/CHampppppppp/driver-focus/releases/download/v1.3.0/Driver-Focus-1.3.0-win64.zip)** · [简体中文安装指南](README.zh-CN.md) · [Releases and checksums](https://github.com/CHampppppppp/driver-focus/releases)
+**[Download Driver Focus 1.4.0 for Windows x64](https://github.com/CHampppppppp/driver-focus/releases/download/v1.4.0/Driver-Focus-Setup-win64.zip)** · [简体中文](README.zh-CN.md) · [Release notes](https://github.com/CHampppppppp/driver-focus/releases/latest)
 
-| In the driver's seat | What to do |
-| --- | --- |
-| Focus on a person or object | With empty hands, hold <kbd>Right Mouse</kbd> for at least 0.1 seconds. Release to stop. |
-| Back out of the phone | Tap <kbd>↑</kbd> to open it. Tap either <kbd>Ctrl</kbd> once per level. |
-| Leave a mod shop menu | Stop, release WASD and Space, then tap <kbd>Ctrl</kbd>. If needed, tap <kbd>↓</kbd> to select a menu item first. |
+One offline installer for LarpCity and VODKA. **ViceHook is included.** Setup keeps your existing copy.
 
-## Install
+## Quick start
 
-Already using DriverKeys 1.3? You have the same plugin. Keep your existing file and bindings. The filename and log prefix still use `DriverKeys`.
+1. Close the game. Extract the ZIP and open **DriverFocus.exe**.
+2. Drop your Larp or VODKA folder into the window. Review the changes and click **Install**.
+3. Start the game. With empty hands in the driver's seat, hold right-click near a target that responds to holding ↑.
 
-Designed for **LarpCity 1.3.1**, **ViceHook 0.3.3** with LARP support, **GTA VI story mode 1.0.2.1** (build `1794606036`). Use keyboard driving. Check for `mods\ViceHook.dll` and `controls.ini` in your active Larp folder. [Dependency details](BUILD.md#runtime) · No numpad or Kerosene menu required.
+**Go back** · Tap ↑ to open the phone, then Ctrl to go back one level. In a mod shop, stop and release WASD and Space first.
 
-1. Exit the game. Back up `controls.ini`. Extract the release ZIP and copy `DriverKeys.asi` into `mods` beside `ViceHook.dll`.
-2. Edit the two existing entries in `controls.ini`. Append `0x86` to `dpad_up` and `0x87` to `cancel`. Keep your current keys. With Classic PC bindings the result looks like this.
+**Undo** · Exit the game, reopen the installer, choose the same folder and click **Undo setup**.
 
-   ```ini
-   dpad_up = UP, T, 0x86
-   cancel = BACKSPACE, 0x87
-   ```
+<details>
+<summary>Already installed, missing the installer or having input trouble?</summary>
 
-   If `cancel = none`, use `cancel = 0x87`. Keep one line per action. Reserve F23 and F24 for Driver Focus. You never need to press them.
-3. Restart in keyboard and mouse mode. Look for `[DriverKeys] 1.3 ready` in `mods\ViceHook.log`. Try the phone in the driver's seat of a Banshee.
+- Keep DriverKeys 1.3 if it already works. Older archives have only the plugin. See [manual setup](INSTALL.txt).
+- Start the game once to create the keyboard profile. Enable native mods and keyboard driving. Choose the folder with `controls.ini` (Larp) or `bindings.ini` (VODKA).
+- Setup backs up the profile. It adds ViceHook only if missing. Undo keeps pre-existing files and leaves a shared or updated ViceHook in place.
+- If VODKA reports a right-click conflict, setup unbinds native right-click aim for all vehicles. To retain a separate native shortcut, assign another key to `VehicleAim` first.
+- Focus skips passengers, pedestrians, aircraft and unknown models. After using a menu, resume driving or wait 15 seconds before trying again.
+- Checked with LarpCity 1.3.1 and VODKA 0.7.4, story build `1794606036`. VODKA initialized successfully. In-car behavior still needs confirmation. Only the input source was checked for 0.7.5.
 
-**Uninstall** · Exit the game, remove `mods\DriverKeys.asi` and undo the two additions. Restore `none` if that was the previous value.
+</details>
 
-## If a key doesn't respond
-
-- **No log entry?** Check the active Larp folder, ViceHook's LARP support and the game build. A different build disables the plugin.
-- **Focus stopped after menu navigation?** Resume driving or wait 15 seconds. Release and hold right-click again. Phone screens, scripted cameras and switching away from the game interrupt focus. The game decides which targets are interactive.
-- **The log says “sent” but nothing happens?** Recheck both bindings after changing profiles or saving with F10. Driver Focus uses Windows `SendInput` for F23 and F24. Other global shortcuts on those keys can conflict.
-- **Ctrl went back somewhere else?** Shop detection uses a stopped vehicle plus an interior, camera state or recent menu input. It can also match other parking areas. The phone fallback lasts up to 8 seconds after a tap of ↑ or 1. Existing Ctrl bindings still apply.
-
-Driver Focus checks the foreground window and driver seat. It skips passengers, walking, aircraft and unknown models. The [model filter](tools/models.py) enables 270 IDs from the [vehicle list](data/vehicles.txt). The simulator checks these IDs. In-game behavior can vary by vehicle and camera.
-
-[Build and run the tests](BUILD.md) · [Report a problem](https://github.com/CHampppppppp/driver-focus/issues/new) · [MIT license](LICENSE) · [Third-party credits](NOTICE.md)
-
-Independent community project. No affiliation with Rockstar Games, Take-Two Interactive, LarpCity or ViceHook.
+[Manual setup and compatibility](INSTALL.txt) · [Report an issue](https://github.com/CHampppppppp/driver-focus/issues/new) · [Development](BUILD.md) · [License](LICENSE) · [Credits](NOTICE.md)
