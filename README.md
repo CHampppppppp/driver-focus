@@ -1,5 +1,10 @@
 # Driver Focus
 
+![Release](https://img.shields.io/github/v/release/CHampppppppp/gta6-driver-focus?style=for-the-badge&color=green)
+![Downloads](https://img.shields.io/github/downloads/CHampppppppp/gta6-driver-focus/total?style=for-the-badge&color=blue)
+![License](https://img.shields.io/github/license/CHampppppppp/gta6-driver-focus?style=for-the-badge&color=orange)
+![Stars](https://img.shields.io/github/stars/CHampppppppp/gta6-driver-focus?style=for-the-badge&color=yellow)
+
 **Hold right-click with empty hands to focus from the driver's seat. Tap Ctrl to go back on the phone or in a mod shop.**
 
 **[Download Driver Focus 1.4.0 for Windows x64](https://github.com/CHampppppppp/driver-focus/releases/download/v1.4.0/Driver-Focus-Setup-win64.zip)** · [简体中文](README.zh-CN.md) · [Release notes](https://github.com/CHampppppppp/driver-focus/releases/latest)
